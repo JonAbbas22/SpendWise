@@ -1,0 +1,97 @@
+<resources>
+    <string name="app_name">SpendWise</string>
+    <string name="app_tagline">Smart Expense Tracker</string>
+
+    <!-- Activity Titles -->
+    <string name="title_dashboard">Dashboard</string>
+    <string name="title_add_expense">Add Expense</string>
+    <string name="title_edit_expense">Edit Expense</string>
+    <string name="title_expense_details">Expense Details</string>
+    <string name="title_budget">Budget Management</string>
+    <string name="title_reports">Reports</string>
+    <string name="title_profile">Profile</string>
+    <string name="title_settings">Settings</string>
+    <string name="title_login">Sign In</string>
+
+    <!-- Tabs -->
+    <string name="tab_all_expenses">All Expenses</string>
+    <string name="tab_food_expenses">Food Expenses</string>
+    <string name="tab_other_expenses">Other Expenses</string>
+
+    <!-- Drawer & Menus -->
+    <string name="nav_open">Open navigation drawer</string>
+    <string name="nav_close">Close navigation drawer</string>
+    <string name="menu_home">Home</string>
+    <string name="menu_dashboard">Dashboard</string>
+    <string name="menu_add_expense">Add Expense</string>
+    <string name="menu_expense_history">Expense History</string>
+    <string name="menu_budget">Budget</string>
+    <string name="menu_budget_management">Budget Management</string>
+    <string name="menu_reports">Reports</string>
+    <string name="menu_profile">Profile</string>
+    <string name="menu_settings">Settings</string>
+    <string name="menu_logout">Logout</string>
+
+    <!-- Context & Popup Menu -->
+    <string name="action_edit_expense">Edit Expense</string>
+    <string name="action_delete_expense">Delete Expense</string>
+    <string name="action_view_details">View Details</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_share_details">Share Details</string>
+    <string name="action_more_options">More options</string>
+
+    <!-- Dashboard & Summary -->
+    <string name="welcome_title">Welcome to SpendWise</string>
+    <string name="welcome_subtitle">Track, manage, and optimize your daily spending in PKR.</string>
+    <string name="label_total_expenses">Total Expenses</string>
+    <string name="label_transactions">Transactions</string>
+    <string name="label_recent_expenses">Recent Expenses</string>
+    <string name="label_view_all">View All</string>
+    <string name="empty_expenses_title">No expenses yet</string>
+    <string name="empty_expenses_message">Tap the + button to record your first expense.</string>
+    <string name="empty_food_message">No food expenses recorded yet.</string>
+    <string name="empty_other_message">No other expenses recorded yet.</string>
+
+    <!-- Form Labels -->
+    <string name="hint_expense_title">Expense Title (e.g., Grocery)</string>
+    <string name="hint_amount">Amount (PKR)</string>
+    <string name="label_category">Category</string>
+    <string name="hint_date">Date (DD MMM YYYY)</string>
+    <string name="label_payment_method">Payment Method</string>
+    <string name="btn_save_expense">Save Expense</string>
+    <string name="btn_update_expense">Update Expense</string>
+    <string name="btn_delete_expense">Delete Expense</string>
+    <string name="btn_share_expense">Share Details</string>
+
+    <!-- Dialogs & Messages -->
+    <string name="dialog_delete_title">Delete Expense</string>
+    <string name="dialog_delete_message">Are you sure you want to delete \"%1$s\"? This action cannot be undone.</string>
+    <string name="dialog_logout_title">Logout</string>
+    <string name="dialog_logout_message">Are you sure you want to logout from SpendWise?</string>
+    <string name="dialog_cancel">Cancel</string>
+    <string name="dialog_delete">Delete</string>
+    <string name="dialog_logout">Logout</string>
+    <string name="msg_expense_saved">Expense saved successfully</string>
+    <string name="msg_expense_updated">Expense updated successfully</string>
+    <string name="msg_expense_deleted">Expense deleted</string>
+    <string name="msg_logged_out">Logged out successfully</string>
+    <string name="msg_share_via">Share Expense Details</string>
+
+    <!-- Validation -->
+    <string name="err_title_required">Please enter an expense title</string>
+    <string name="err_amount_required">Please enter an amount</string>
+    <string name="err_amount_invalid">Please enter a valid positive amount</string>
+    <string name="err_date_required">Please select a date</string>
+
+    <!-- Supporting Screens -->
+    <string name="label_monthly_budget">Monthly Budget</string>
+    <string name="btn_save_budget">Save Budget</string>
+    <string name="label_category_breakdown">Category Breakdown</string>
+    <string name="btn_save_profile">Save Profile</string>
+    <string name="btn_reset_sample">Restore Sample Expenses</string>
+    <string name="btn_clear_all">Clear All Expenses</string>
+    <string name="btn_sign_in">Sign In to SpendWise</string>
+    <string name="currency_pkr">Rs. 0</string>
+    <string name="app_version">SpendWise v1.0 (Assignment 3)</string>
+</resources>
